@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Puy du Fou Experience</string>
+
+    <string name="btn_favorito_add">Añadir a favoritos</string>
+    <string name="btn_favorito_remove">Quitar de favoritos</string>
+    <string name="btn_notificacion">Crear recordatorio</string>
+
+    <string name="notificacion_titulo">Recordatorio de espectáculo</string>
+    <string name="imagen_espectaculo">Imagen del espectáculo</string>
+
+</resources>

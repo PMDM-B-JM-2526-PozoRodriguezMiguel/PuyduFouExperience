@@ -1,0 +1,48 @@
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.puydufouexperience.ui.login.LoginFragment"
+        android:label="Login">
+
+        <action
+            android:id="@+id/action_loginFragment_to_espectaculosFragment"
+            app:destination="@id/espectaculosFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/espectaculosFragment"
+        android:name="com.example.puydufouexperience.ui.espectaculos.EspectaculosFragment"
+        android:label="Espectáculos">
+
+        <action
+            android:id="@+id/action_espectaculosFragment_to_detalleFragment"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/mapaFragment"
+        android:name="com.example.puydufouexperience.ui.mapa.MapaFragment"
+        android:label="Mapa" />
+
+    <fragment
+        android:id="@+id/favoritosFragment"
+        android:name="com.example.puydufouexperience.ui.favoritos.FavoritosFragment"
+        android:label="Favoritos" />
+
+    <fragment
+        android:id="@+id/ajustesFragment"
+        android:name="com.example.puydufouexperience.ui.ajustes.AjustesFragment"
+        android:label="Ajustes" />
+
+    <fragment
+        android:id="@+id/detalleFragment"
+        android:name="com.example.puydufouexperience.ui.detalle.DetalleFragment"
+        android:label="Detalle" />
+</navigation>

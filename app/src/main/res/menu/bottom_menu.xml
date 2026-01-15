@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/espectaculosFragment"
+        android:title="Espectáculos"
+        android:icon="@drawable/ic_espectaculos" />
+
+    <item
+        android:id="@+id/mapaFragment"
+        android:title="Mapa"
+        android:icon="@drawable/ic_mapa" />
+
+    <item
+        android:id="@+id/favoritosFragment"
+        android:title="Favoritos"
+        android:icon="@drawable/ic_favoritos" />
+
+    <item
+        android:id="@+id/ajustesFragment"
+        android:title="Ajustes"
+        android:icon="@drawable/ic_ajustes" />
+
+</menu>
